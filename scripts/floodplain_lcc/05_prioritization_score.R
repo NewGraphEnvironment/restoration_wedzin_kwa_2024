@@ -17,7 +17,7 @@
 #   - Sites: data/gis/sites_prioritized.geojson (from prioritize.R)
 #
 # Requires:
-#   - SSH tunnel: ssh -L 63333:<db_host>:5432 <ssh_host>
+#   - SSH tunnel: ssh -L <port>:<db_host>:5432 <ssh_host>
 #   - R packages: fresh, sf, readr, dplyr, purrr, tidyr
 #
 # Outputs:
